@@ -1,0 +1,396 @@
+
+:root {
+    --bordo: #70263D;
+    --bordo-oscuro: #4E192B;
+    --rosa-pastel: #F7DDE5;
+    --rosa-claro: #FCEEF2;
+    --amarillo-pastel: #FFF0B8;
+    --blanco-calido: #FFFCFA;
+    --texto: #5A4148;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--blanco-calido);
+    color: var(--texto);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+
+.encabezado {
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--blanco-calido);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--bordo);
+}
+
+.logo span {
+    color: #C77A94;
+}
+
+.navegacion {
+    display: flex;
+    gap: 35px;
+}
+
+.navegacion a {
+    color: var(--texto);
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navegacion a:hover,
+.navegacion a.activo {
+    color: var(--bordo);
+}
+
+
+
+
+.portada {
+    min-height: 80vh;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background-color: var(--rosa-claro);
+}
+
+.contenido-portada {
+    max-width: 550px;
+}
+
+.subtitulo {
+    color: var(--bordo);
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.portada h1 {
+    color: var(--bordo);
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.descripcion {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.imagen-portada {
+    width: 45%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 250px 250px 20px 20px;
+}
+
+.imagen-portada img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+.boton {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--bordo);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: var(--bordo-oscuro);
+    transform: translateY(-3px);
+}
+
+.boton-secundario {
+    margin-top: 40px;
+}
+
+
+
+
+.productos {
+    padding: 80px 8%;
+    background-color: var(--blanco-calido);
+}
+
+.texto-seccion {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.texto-seccion h1,
+.texto-seccion h2 {
+    color: var(--bordo);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.texto-seccion p {
+    line-height: 1.7;
+}
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.tarjeta-producto {
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(112, 38, 61, 0.08);
+    transition: 0.3s;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-8px);
+}
+
+.tarjeta-producto img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.tarjeta-producto h2,
+.tarjeta-producto h3 {
+    color: var(--bordo);
+    font-size: 23px;
+    margin: 25px 15px 15px;
+}
+
+.tarjeta-producto p {
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+.precio {
+    color: var(--bordo);
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+
+
+
+.sobre-nosotros {
+    padding: 100px 15%;
+    background-color: var(--rosa-claro);
+}
+
+.sobre-nosotros .texto-seccion {
+    max-width: 850px;
+    margin: auto;
+}
+
+.sobre-nosotros h1 {
+    color: var(--bordo);
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+.sobre-nosotros p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+
+
+
+.interaccion {
+    padding: 80px 8%;
+    background-color: var(--blanco-calido);
+}
+
+.formulario-interaccion {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: var(--rosa-claro);
+    padding: 40px;
+    border-radius: 25px;
+}
+
+.formulario-interaccion label {
+    color: var(--bordo);
+    font-weight: bold;
+}
+
+.formulario-interaccion input {
+    padding: 15px;
+    border: 1px solid #E5B8C7;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: white;
+}
+
+.formulario-interaccion input:focus {
+    outline: 2px solid var(--rosa-pastel);
+    border-color: var(--bordo);
+}
+
+.formulario-interaccion .boton {
+    margin-top: 10px;
+}
+
+.resultado {
+    margin-top: 20px;
+    color: var(--bordo);
+    font-weight: bold;
+    line-height: 1.7;
+}
+
+
+
+
+.pie-pagina {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--bordo);
+    color: white;
+}
+
+.pie-pagina h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+
+
+
+@media (max-width: 900px) {
+
+    .encabezado {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .navegacion {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .portada {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagen-portada {
+        width: 100%;
+        height: 400px;
+    }
+
+    .portada h1 {
+        font-size: 48px;
+    }
+
+    .contenedor-productos {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .encabezado {
+        padding: 20px;
+    }
+
+    .navegacion {
+        gap: 15px;
+    }
+
+    .navegacion a {
+        font-size: 13px;
+    }
+
+    .portada {
+        padding: 40px 20px;
+    }
+
+    .portada h1 {
+        font-size: 40px;
+    }
+
+    .imagen-portada {
+        height: 320px;
+    }
+
+    .productos,
+    .interaccion {
+        padding: 60px 20px;
+    }
+
+    .contenedor-productos {
+        grid-template-columns: 1fr;
+    }
+
+    .texto-seccion h1,
+    .texto-seccion h2 {
+        font-size: 32px;
+    }
+
+    .sobre-nosotros {
+        padding: 60px 25px;
+    }
+
+    .sobre-nosotros h1 {
+        font-size: 35px;
+    }
+
+    .formulario-interaccion {
+        padding: 25px;
+    }
+
+}
